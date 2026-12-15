@@ -1,0 +1,1 @@
+tambien abra python para que apoye un poco en algunas zoonas
